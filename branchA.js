@@ -9,3 +9,7 @@ function getBranchA() {
 function addNewFunction () {
     console.log('Add new fucntion in branch A')
 }
+
+function addFinalFunction() {
+    console.log('Add a final function in branch A')
+}
