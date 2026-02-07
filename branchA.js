@@ -5,3 +5,7 @@ function branchA() {
 function getBranchA() {
     console.log('Got branch A')
 }
+
+function addNewFunction () {
+    console.log('Add new fucntion in branch A')
+}
